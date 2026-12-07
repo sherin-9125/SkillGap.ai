@@ -1,0 +1,132 @@
+
+@import "tailwindcss";
+
+@theme {
+  /* =====================================
+     DARK OBSIDIAN — FOUNDATION
+  ===================================== */
+
+  --color-choc-canvas: #141A18;
+  --color-choc-surface: #1C2420;
+  --color-choc-card: #222B27;
+  --color-choc-hover: #2D3832;
+
+  /* =====================================
+     OBSIDIAN — DARK ANCHORS
+  ===================================== */
+
+  --color-obsidian: #151C19;
+  --color-charcoal: #222B27;
+  --color-graphite: #101513;
+
+  /* =====================================
+     COPPER — PRIMARY BRAND
+  ===================================== */
+
+  --color-copper: #B87555;
+  --color-copper-light: #D09575;
+  --color-copper-dark: #92583F;
+
+  /* =====================================
+     PETROL TEAL — SECONDARY
+  ===================================== */
+
+  --color-petrol: #3D7065;
+  --color-petrol-light: #6D9B8D;
+  --color-petrol-dark: #284C43;
+
+  /* =====================================
+     BURGUNDY — SKILL GAPS / WARNINGS
+  ===================================== */
+
+  --color-burgundy: #A45F57;
+  --color-burgundy-light: #C17B73;
+  --color-burgundy-dark: #74413D;
+
+  /* =====================================
+     ARCTIC CYAN — DATA HIGHLIGHTS
+  ===================================== */
+
+  --color-arctic: #7ECBD0;
+  --color-arctic-muted: #4F9297;
+
+  /* =====================================
+     BRASS — SUBTLE PREMIUM DETAILS
+  ===================================== */
+
+  --color-brass: #B89A63;
+
+  /* =====================================
+     TYPOGRAPHY
+  ===================================== */
+
+  --color-ink: #F1EDE5;
+  --color-ink-muted: #B0B8B1;
+  --color-ink-subtle: #818C85;
+
+  /* =====================================
+     BORDERS
+  ===================================== */
+
+  --color-hairline: #354039;
+  --color-hairline-strong: #4A574F;
+
+  /* =====================================
+     FONTS
+  ===================================== */
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-choc-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  ::selection {
+    background-color: var(--color-copper);
+    color: #141A18;
+  }
+}
+
+/* =====================================
+   SKILL GAP VISUAL UTILITIES
+===================================== */
+
+@layer utilities {
+  /* Skill deficit patterns */
+
+  .bg-gap-hatch {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      rgba(184, 117, 85, 0.32),
+      rgba(184, 117, 85, 0.32) 3px,
+      transparent 3px,
+      transparent 7px
+    );
+  }
+
+  .bg-gap-hatch-subtle {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      rgba(184, 117, 85, 0.12),
+      rgba(184, 117, 85, 0.12) 3px,
+      transparent 3px,
+      transparent 7px
+    );
+  }
+}

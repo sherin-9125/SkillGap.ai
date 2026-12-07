@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / React / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# Environment Variables & Secrets
+.env
+*.env
+
+# Logs & OS / Editor
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# Large ESCO datasets and precomputed embeddings (generated via ingest_esco.py)
+backend/data/
